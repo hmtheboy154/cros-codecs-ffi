@@ -1,0 +1,5 @@
+language = "C"
+include_guard = "CROS_CODECS_FFI_H"
+
+[export]
+include = ["VaapiC2Decoder", "C2DecodeJobOpaque", "FFI_VideoFrameOpaque", "FFI_StreamInfo", "VaapiC2Encoder", "C2EncodeJobOpaque"]
